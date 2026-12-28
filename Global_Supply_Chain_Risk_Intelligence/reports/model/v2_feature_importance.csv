@@ -1,0 +1,239 @@
+Feature,Importance
+Days for shipment (scheduled),0.16301142
+Shipping Mode_Standard Class,0.16027631
+Shipping Mode_First Class,0.12787275
+Shipping Mode_Same Day,0.054732844
+Shipping Mode_Second Class,0.026113953
+Order Country_Estados Unidos,0.0051111165
+Order Country_Cuba,0.004616732
+Order Country_Venezuela,0.0046113105
+Order Region_North Africa,0.0037646862
+Order Country_Hungría,0.003719154
+Order Region_West of USA ,0.0035919237
+Order Country_Nigeria,0.0035492775
+Order Country_Bolivia,0.0035367848
+Order Region_Northern Europe,0.0035062584
+Order Country_Indonesia,0.0035004998
+Order Country_Mozambique,0.0034703193
+Order Country_Pakistán,0.0033920647
+Order Country_Marruecos,0.003353908
+Order Region_US Center ,0.0033190462
+Order Country_Panamá,0.0033039104
+Order Country_India,0.003292662
+Market_LATAM,0.003281529
+Order Country_República Democrática del Congo,0.0032778748
+Order Country_Japón,0.0032652968
+Order Region_West Asia,0.0032576523
+Order Country_Israel,0.0032467744
+Order Country_Suecia,0.0032359483
+Order Country_Ucrania,0.0032337354
+Order Country_Irak,0.0032201773
+Order Country_El Salvador,0.0031463034
+Order Region_South Asia,0.0031372064
+Order Region_South of  USA ,0.003118236
+Order Country_Argentina,0.003117323
+Order Country_Nicaragua,0.0031105694
+Order Country_Tanzania,0.0031017975
+Order Country_Filipinas,0.0030956303
+Order Country_Francia,0.0030865446
+Order Region_Southern Europe,0.0030763126
+Order Country_Bélgica,0.0030698727
+Order Region_Central Asia,0.0030670112
+Order Country_Haití,0.0030631637
+Order Country_Rusia,0.0030586517
+Order Region_Eastern Europe,0.0030451557
+Order Country_Turquía,0.003013216
+Order Country_España,0.0029914565
+Customer Segment_Home Office,0.002990009
+Order Country_Italia,0.0029705581
+Order Country_Singapur,0.0029460718
+Order Country_Tailandia,0.0028996153
+Order Country_Suiza,0.002857976
+Order Country_Alemania,0.0028490943
+Market_USCA,0.0028464973
+Order_Day,0.0028460168
+Order Country_Bangladés,0.0028453434
+Order Country_Arabia Saudí,0.0027801816
+Order Region_Canada,0.002773188
+Order Region_Southern Africa,0.0027367605
+Order Country_Brasil,0.0027318692
+Order Country_Malasia,0.0027272536
+Order Region_Central America,0.0027216224
+Order Country_Austria,0.0026930152
+Order Country_China,0.002687789
+Order Region_East of USA,0.0026844963
+Order Country_Kirguistán,0.0026610803
+Order Country_Portugal,0.0026468611
+Order Country_Reino Unido,0.0026443966
+Order Country_Perú,0.002640868
+Order Country_Vietnam,0.0026354953
+Order Country_Afganistán,0.0026323968
+Order_Weekday,0.0026270526
+Order Region_Eastern Asia,0.0026221878
+Order Country_Australia,0.0026042243
+Order Country_Polonia,0.0026018661
+Order Country_Canada,0.0025968775
+Order Country_Rumania,0.0025949117
+Order Country_Corea del Sur,0.0025796758
+Order_Month,0.0025722862
+Order Region_West Africa,0.0025713001
+Order Country_República Dominicana,0.0025676824
+Order Country_Croacia,0.0025463393
+Order Country_Lituania,0.0025376307
+Order Country_Bielorrusia,0.0025369425
+Order Country_Colombia,0.0025241612
+Order Region_Central Africa,0.0025083877
+Order Country_Somalia,0.002463491
+Order Country_Honduras,0.0024542687
+Order Region_Caribbean,0.0024433574
+Order Country_Irán,0.002442954
+Order Country_Egipto,0.0024424435
+Order Country_Guatemala,0.002415913
+Customer Segment_Corporate,0.0024153588
+Market_Africa,0.0024038232
+Customer Segment_Consumer,0.002389626
+Order Region_Southeast Asia,0.0023274613
+Order Region_East Africa,0.002325305
+Order Country_Turkmenistán,0.0023246773
+Order Country_Dinamarca,0.00231855
+Order Country_Kazajistán,0.0022856263
+Order Country_Georgia,0.0022849534
+Order Region_Oceania,0.002282874
+Order Country_Ruanda,0.0022815287
+Order Region_South America,0.002278102
+Order Country_Senegal,0.002255873
+Market_Europe,0.0022551243
+Order Country_Namibia,0.0022550141
+Order Country_Azerbaiyán,0.0022478597
+Order_Year,0.0022363157
+Order Country_Zambia,0.0022338845
+Order Region_Western Europe,0.0022267594
+Order Country_Chile,0.0022212192
+Order Country_Myanmar (Birmania),0.002177585
+Order Country_Camerún,0.002169138
+Order Country_Camboya,0.0021433418
+Order Country_Libia,0.002127045
+Order Country_Gabón,0.002118241
+Order Country_Costa de Marfil,0.002114803
+Order Country_Kenia,0.0021053024
+Department Name_Outdoors,0.0021051513
+Order Country_Mali,0.0020785606
+Order Country_Yemen,0.0020644646
+Order Country_Togo,0.002059829
+Order Country_Yibuti,0.0020564215
+Category Name_Tennis & Racquet,0.0020449015
+Order Country_Zimbabue,0.002024973
+Order Country_Jordania,0.0020045869
+Category Name_Shop By Sport,0.0019967228
+Order Country_Mongolia,0.0019872242
+Order Country_República Checa,0.001982159
+Category Name_Boxing & MMA,0.001947144
+Order Country_Ecuador,0.0019445702
+Order Country_México,0.0019368251
+Order Country_Países Bajos,0.0019252548
+Order Country_Angola,0.0019146381
+Category Name_Electronics,0.001913144
+Category Name_Lacrosse,0.0019116094
+Order Country_Finlandia,0.0018817555
+Order Country_Argelia,0.0018634159
+Order Country_Estonia,0.0018624909
+Order Country_Níger,0.0018617884
+Order Country_Uganda,0.0018454614
+Category Name_Hockey,0.0018442874
+Order Country_Noruega,0.0018344568
+Department Name_Fitness,0.0018134443
+Order Country_Sudán,0.0018131691
+Market_Pacific Asia,0.0017855201
+Category Name_Baseball & Softball,0.0017734499
+Order Country_Sierra Leona,0.0017705534
+Category Name_Accessories,0.0017674557
+Category Name_Trade-In,0.0017640461
+Category Name_Fishing,0.0017471072
+Category Name_Girls' Apparel,0.0017411695
+Order Country_Irlanda,0.0017333565
+Order Country_Benín,0.0017320807
+Category Name_Water Sports,0.0017318232
+Department Name_Footwear,0.0017066842
+Order Country_Ghana,0.0017052372
+Department Name_Golf,0.0016857912
+Order Country_Nueva Zelanda,0.0016745011
+Order Item Discount,0.0016453083
+Category Name_Hunting & Shooting,0.001644163
+Order Country_SudAfrica,0.001626768
+Order Country_Guinea,0.0016167313
+Order Country_Guinea-Bissau,0.0015907288
+Category Name_Fitness Accessories,0.0015819893
+Order Country_Siria,0.0015656322
+Order Country_Etiopía,0.0015565634
+Order Country_Uruguay,0.0015418568
+Category Name_Indoor/Outdoor Games,0.0015390872
+Category Name_Cardio Equipment,0.0015290292
+Category Name_Golf Apparel,0.0015281326
+Order Country_Costa Rica,0.0015088111
+Order Item Product Price,0.0014876656
+Order Country_Paraguay,0.0014649035
+Order Item Discount Rate,0.0014628883
+Order Country_Jamaica,0.0014575548
+Department Name_Apparel,0.001453404
+Order Country_Trinidad y Tobago,0.0014521838
+Order Country_Hong Kong,0.0014041901
+Category Name_Men's Footwear,0.0013902761
+Order Country_Bulgaria,0.0013883078
+Category Name_Golf Balls,0.0013811341
+Category Name_Golf Shoes,0.0013800916
+Order Country_Grecia,0.0013634372
+Order Country_Albania,0.0013599405
+Category Name_Camping & Hiking,0.0013496536
+Order Item Quantity,0.0013472694
+Department Name_Fan Shop,0.001337922
+Order Country_Bosnia y Herzegovina,0.0012992236
+Order Country_Qatar,0.001290385
+Category Name_Women's Apparel,0.0012645856
+Order Country_Taiwán,0.001263924
+Order Country_Mauritania,0.001260302
+Order Country_Madagascar,0.001256458
+Order Country_Lesoto,0.0012468713
+Order Country_Moldavia,0.0012413211
+Order Country_Uzbekistán,0.001224384
+Category Name_Golf Gloves,0.0012113892
+Order Country_Burkina Faso,0.0011962422
+Order Country_Eslovaquia,0.001178043
+Order Country_Suazilandia,0.0011771526
+Category Name_Cleats,0.0011737287
+Order Country_Nepal,0.0011701537
+Order Country_Líbano,0.0011676603
+Order Country_Barbados,0.0011671253
+Order Country_Liberia,0.0011489202
+Order Country_Martinica,0.0011144107
+Order Country_Papúa Nueva Guinea,0.0011077039
+Order Country_Túnez,0.0010988993
+Order Country_República Centroafricana,0.0010915954
+Order Country_Emiratos Árabes Unidos,0.0009970774
+Order Country_Omán,0.00093452045
+Order Country_Guadalupe,0.0009229522
+Order Country_Tayikistán,0.00089274836
+Order Country_Sri Lanka,0.0007551793
+Order Country_Macedonia,0.000692106
+Order Country_Surinam,0.0006758001
+Order Country_República del Congo,0.00051414355
+Order Country_Armenia,0.0
+Order Country_Botsuana,0.0
+Order Country_Burundi,0.0
+Order Country_Chad,0.0
+Order Country_Baréin,0.0
+Order Country_Eritrea,0.0
+Order Country_Chipre,0.0
+Order Country_Bután,0.0
+Order Country_Belice,0.0
+Order Country_Guayana Francesa,0.0
+Order Country_Eslovenia,0.0
+Order Country_Guinea Ecuatorial,0.0
+Order Country_Guyana,0.0
+Order Country_Montenegro,0.0
+Order Country_Laos,0.0
+Order Country_Kuwait,0.0
+Order Country_Luxemburgo,0.0
+Order Country_Sudán del Sur,0.0
+Order Country_Serbia,0.0
+Order Country_República de Gambia,0.0
+Order Country_Sáhara Occidental,0.0
